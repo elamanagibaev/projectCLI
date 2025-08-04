@@ -1,0 +1,90 @@
+hello (up)
+HELLO (low)
+hello (cap)
+this is (up,2) test
+THIS IS TEST (low,3) done
+one two three four (cap,4)
+a b c d e f g h i j (up,10)
+HELLO (low,1)
+good morning (cap,2)
+a (hex)
+ff (hex)
+ffff (hex)
+101 (bin)
+11111111 (bin)
+a (hex) 101 (bin)
+a apple
+a egg
+a ice
+a orange
+a umbrella
+a horse
+a dog
+hello , world
+hello . world
+hello ! world
+hello ? world
+hello : world
+hello ; world
+wait ... okay
+really !?
+'hello' world
+<пустая строка>
+hello (foo)
+hello (up) (low) (cap)
+ff (hex) (up)
+101 (bin) (cap)
+hello (up) world (cap)
+(up) hello
+hello (up)
+a b c d e (up,5) (low,2) (cap,3)
+привет (up)
+你好 (up)
+hello    (up)   world
+hello	(up)	world
+HELLO (low,0)
+hello (up,-1)
+hello (cap,x)
+a (hex) 101 (bin) a apple
+a b c d e f g h i j k l m n o p q r s t (up,20)
+0 (hex)
+0 (bin)
+zzz (hex)
+2 (bin)
+a (hex) b (hex)
+10 (bin) 11 (bin)
+hello (up) , world (cap)
+wait ! okay ? fine . yes , no : maybe ; done
+one (cap) two (cap) three (cap)
+one (up) two (up) three (up)
+ONE (low) TWO (low) THREE (low)
+a apple a horse a umbrella ff (hex) 101 (bin) hello (up) world (cap) (low,2)
+hello (cap) (up)
+hello (up) (cap)
+   
+<табуляция>
+'hello,' world!
+'hello' , world
+a 'apple'
+hello ... !?
+hello (cap)
+(cap) hello
+hello (cap) (cap)
+HELLO (low) (cap)
+ff (hex) (cap)
+101 (bin) (up)
+a apple a egg a ice a orange a umbrella a horse
+ff (hex) 101 (bin) hello (up) world (cap) a apple
+hello (up,x) (cap,y)
+hello (up,-5)
+hello (up,0)
+a egg a dog a apple a car
+hello,world!this:is;test?
+hello     world
+привет мир 你好
+10 (hex) 101 (bin)
+wait , okay : yes ; no . maybe ! really ?
+a a apple
+hello () world
+hello ,world
+a ,b .c !d ?e :f ;g
